@@ -137,7 +137,8 @@ function SchedulePage() {
                 return (
                   <Link
                     key={session.talkSlug}
-                    to={`/talks/${talk.slug}`}
+                    to={"/talks/$slug"}
+                    params={{ slug: talk.slug }}
                     className="group block"
                   >
                     <div className="relative flex gap-6 md:gap-10">
@@ -156,7 +157,7 @@ function SchedulePage() {
 
                       {/* Session card */}
                       <div
-                        className="flex-1 relative overflow-hidden rounded-2xl bg-card border border-border/50 
+                        className="flex-1 relative overflow-hidden rounded-2xl bg-card border border-border/50
                           group-hover:border-gold/50 transition-all duration-300 group-hover:shadow-xl group-hover:shadow-gold/5
                           group-hover:-translate-y-1"
                         style={{
