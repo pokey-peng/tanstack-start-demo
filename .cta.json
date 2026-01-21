@@ -1,0 +1,36 @@
+{
+  "projectName": "tanstack-start-demo",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "pnpm",
+  "tailwind": true,
+  "addOnOptions": {
+    "prisma": {
+      "database": "postgres"
+    }
+  },
+  "git": true,
+  "version": 1,
+  "framework": "react-cra",
+  "chosenAddOns": [
+    "biome",
+    "netlify",
+    "start",
+    "shadcn",
+    "ai",
+    "mcp",
+    "tanstack-query",
+    "better-auth",
+    "convex",
+    "prisma",
+    "sentry",
+    "compiler",
+    "form",
+    "t3env",
+    "table",
+    "store",
+    "oRPC",
+    "storybook",
+    "events"
+  ]
+}
